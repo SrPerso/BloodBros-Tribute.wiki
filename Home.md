@@ -18,8 +18,8 @@ The levels are divided into 5 phases of 4 levels each, with a boss at the end of
 
 ##Index
 
-* [General Analysis]()
-* [Design]()
-* [UI]()
-* [Audio]()
-* [Art]()
+* [General Analysis](https://github.com/SrPerso/VictoriousSecret/wiki/GeneralAnalysis)
+* [Design](https://github.com/SrPerso/VictoriousSecret/wiki/Design)
+* [UI](https://github.com/SrPerso/VictoriousSecret/wiki/UI)
+* [Audio](https://github.com/SrPerso/VictoriousSecret/wiki/Audio)
+* [Art](https://github.com/SrPerso/VictoriousSecret/wiki/Art)
