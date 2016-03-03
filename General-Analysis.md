@@ -1,1 +1,9 @@
----
+##Game analysis
+
+Blood bros is a recreative game born in 1990, this game was developed and publicized by TAD Corporation in the european and japanese market, at the same time it was publicated by Fabtek corporation in USA.TAD Corporation was a manufacturer of arcade video games, it was founded by Tadashi “TAD” Yokoyama who would be the president of the company until it closed in 1993.
+
+The game was created after the success of Cabal. We could come to think that is a sequel of cabal, but not at all. blood bros is not a continuation of cabal, simply it use the same structure and gameplay that cabal use except for the obviously changes in the mood.
+
+The game story is really simply, it is about two brothers, in the far west trying to hunt together John, the Most wanted outlaw in dodge City. This short story doesn’t make blood bros a bad game, maybe i could say that the story doesn’t really matter, the gameplay is .
+
+Thinking about the genre we could catalog like a shooter, the game just is about aim with the scope and shooting the differents enemies simulating the far west. You must move right and left to dodge the bullets trying to survive and kill everybody in the place. Also you can destroy every building in the game eventually the mountains in the background giving you some power ups and diferents guns.
