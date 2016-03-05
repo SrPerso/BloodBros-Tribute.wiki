@@ -4,8 +4,13 @@
 
 Blood bros is a recreative game born in 1990, this game was developed and publicized by TAD Corporation in the european and japanese market, at the same time it was publicated by Fabtek corporation in USA.TAD Corporation was a manufacturer of arcade video games, it was founded by Tadashi “TAD” Yokoyama who would be the president of the company until it closed in 1993.This company made: Cabal (an arcade shooter like blood bros), Toki (shoot’ em up known in japan like juju densetsu), the beat’ em up Saishu Kakutou kizoku Legionnaire, Sky Smasher (shoot’ em up) and blood bros.
 
-![TAD Corporation](https://upload.wikimedia.org/wikipedia/en/5/5e/TAD_Corporation_logo.png)
+![TAD Corporation](https://upload.wikimedia.org/wikipedia/fr/8/84/TAD_Logo.png)
+TAD Corp Logo.
+
+
 ![Cabal 1988](http://img.gamefaqs.net/screens/1/e/2/gfs_37205_2_31.jpg)
+Cabal, 1988
+
 
 We could come to think that is a sequel of cabal, but not at all. blood bros is not a continuation of cabal, simply it use the same structure and gameplay that cabal use except for the obviously changes in the mood.Cabal was a game with a war mood, you controls a commando to destroy various enemy military bases. This game was innovative for the era and few years later TAD Corp wanted to recreate the game in the trendy mood in that era, the far west, making blood bros.
 
