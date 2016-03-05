@@ -1,1 +1,0 @@
-![Blood Bross](http://pixelmaniacos.com/wp-content/uploads/2014/06/bloodbros_banner.jpg)
