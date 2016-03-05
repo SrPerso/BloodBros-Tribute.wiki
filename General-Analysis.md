@@ -6,12 +6,12 @@ Blood bros is a recreative game born in 1990, this game was developed and public
 
 ![TAD Corporation](https://upload.wikimedia.org/wikipedia/fr/8/84/TAD_Logo.png)
 
-TAD Corp Logo.
+_**TAD Corp Logo.**_
 
 
 ![Cabal 1988](https://upload.wikimedia.org/wikipedia/en/3/38/Cabal_%28arcade_game%29.png)
 
-Cabal, 1988
+_**Cabal, 1988**_
 
 
 We could come to think that is a sequel of cabal, but not at all. blood bros is not a continuation of cabal, simply it use the same structure and gameplay that cabal use except for the obviously changes in the mood.Cabal was a game with a war mood, you controls a commando to destroy various enemy military bases. This game was innovative for the era and few years later TAD Corp wanted to recreate the game in the trendy mood in that era, the far west, making blood bros.
