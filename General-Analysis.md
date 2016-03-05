@@ -6,7 +6,7 @@ Blood bros is a recreative game born in 1990, this game was developed and public
 
 ![TAD Corporation](https://upload.wikimedia.org/wikipedia/fr/8/84/TAD_Logo.png)
 
-_**TAD Corp Logo.**_
+_**TAD Corporation Logo.**_
 
 
 ![Cabal 1988](https://upload.wikimedia.org/wikipedia/en/3/38/Cabal_%28arcade_game%29.png)
