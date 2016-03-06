@@ -16,9 +16,11 @@ _**Cabal, 1988**_
 
 We could come to think that is a sequel of cabal, but not at all. blood bros is not a continuation of cabal, simply it use the same structure and gameplay that cabal use except for the obviously changes in the mood.Cabal was a game with a war mood, you controls a commando to destroy various enemy military bases. This game was innovative for the era and few years later TAD Corp wanted to recreate the game in the trendy mood in that era, the far west, making blood bros.
 
-
-
-The game story is really simply, it is about two brothers, in the far west trying to hunt together John, the Most wanted outlaw in dodge City. This short story doesn’t make blood bros a bad game, maybe i could say that the story doesn’t really matter, the gameplay is .
-
 Thinking about the genre we could catalog like a shooter, the game just is about aim with the scope and shooting the differents enemies simulating the far west. You must move right and left to dodge the bullets trying to survive and kill everybody in the place. Also you can destroy every building in the game eventually the mountains in the background giving you some power ups and diferents guns.
+
+##Plot
+
+The game story is really simply, it is about two brothers, in the far west trying to hunt together John, a huge bandit that is looking for a tresaure gigantic. John is the most wanted in Dodge City, making the brothers be forced to blast their way through anyone who stands in their path. 
+
+This short story doesn’t make blood bros a bad game, maybe i could say that the story doesn’t really matter, the gameplay is .
 
