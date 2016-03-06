@@ -1,7 +1,7 @@
 In Blood Bros. we find two type of audio files: music or “themes” and Fx, being the last ones the most important. 
 
 ###Start Screen
-The start screen will remain silent until the Blood Bros. logo shows up, and then a [short theme]( will play. The “demo” of the first level has no sound despite the fact that the first level does have music when played, and the scoreboard doesn’t have any audio either. [Inserting a coin always makes a sound](http://jardiper.es/VICTORIOUSSECRET/Audio/insertcoin.wav), no matter if it’s in the start screen or while playing. 
+The start screen will remain silent until the Blood Bros. logo shows up, and then a [short theme](http://jardiper.es/VICTORIOUSSECRET/Audio/titletheme.wav) will play. The “demo” of the first level has no sound despite the fact that the first level does have music when played, and the scoreboard doesn’t have any audio either. [Inserting a coin always makes a sound](http://jardiper.es/VICTORIOUSSECRET/Audio/insertcoin.wav), no matter if it’s in the start screen or while playing. 
 
 ###Levels
 At the beginning of each stage a [short audio plays](http://jardiper.es/VICTORIOUSSECRET/Audio/stagescreen.wav), and it’s the same for all of them.
