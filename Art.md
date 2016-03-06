@@ -2,7 +2,7 @@ Here we can find some ilustrations used to decorate or advertise the arcade mach
 
 ![](http://www.jardiper.es/VICTORIOUSSECRET/BBcartel3.jpg)
 
-![](http://www.jardiper.es/VICTORIOUSSECRET/BBcartel4.jpg)
+![](http://www.jardiper.es/VICTORIOUSSECRET/BBcartel1.jpg)
 
 ![](http://www.jardiper.es/VICTORIOUSSECRET/BBcartel2.jpg)
 
