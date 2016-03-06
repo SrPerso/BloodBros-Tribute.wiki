@@ -17,6 +17,6 @@
 
  * [Intro](https://github.com/SrPerso/VictoriousSecret/wiki/Design#intro) 
  * [Rules](https://github.com/SrPerso/VictoriousSecret/wiki/Design#rules) 
- ** [Lives](https://github.com/SrPerso/VictoriousSecret/wiki/Design#lives) 
+ + [Lives](https://github.com/SrPerso/VictoriousSecret/wiki/Design#lives) 
  * [Objectives](https://github.com/SrPerso/VictoriousSecret/wiki/Design) 
  * [Objectives](https://github.com/SrPerso/VictoriousSecret/wiki/Design) 
