@@ -18,5 +18,27 @@
  * [Intro](https://github.com/SrPerso/VictoriousSecret/wiki/Design#intro) 
  * [Rules](https://github.com/SrPerso/VictoriousSecret/wiki/Design#rules) 
      * [Lives](https://github.com/SrPerso/VictoriousSecret/wiki/Design#lives) 
- * [Objectives](https://github.com/SrPerso/VictoriousSecret/wiki/Design) 
- * [Objectives](https://github.com/SrPerso/VictoriousSecret/wiki/Design) 
+     * [Move / Dodge](https://github.com/SrPerso/VictoriousSecret/wiki/Design#movedodge) 
+     * [Firing](https://github.com/SrPerso/VictoriousSecret/wiki/Design#firing) 
+     * [Passing levels](https://github.com/SrPerso/VictoriousSecret/wiki/Design#passing-levels) 
+     * [Destructible objects](https://github.com/SrPerso/VictoriousSecret/wiki/Design#destructive-objects) 
+     * [Enemies](https://github.com/SrPerso/VictoriousSecret/wiki/Design#enemies) 
+ * [Level analysis](https://github.com/SrPerso/VictoriousSecret/wiki/Design#level-analysis) 
+     * [Stage 1-1](https://github.com/SrPerso/VictoriousSecret/wiki/Design#stage-1---1) 
+         * [Weapons](https://github.com/SrPerso/VictoriousSecret/wiki/Design#weapons)
+         * [Enemies](https://github.com/SrPerso/VictoriousSecret/wiki/Design#enemies-1) 
+         * [Score](https://github.com/SrPerso/VictoriousSecret/wiki/Design#score) 
+         * [Extra content](https://github.com/SrPerso/VictoriousSecret/wiki/Design#extra-content) 
+         * [Destructible objects](https://github.com/SrPerso/VictoriousSecret/wiki/Design#Destructible-objects-1)
+
+     * [Stage 1-2](https://github.com/SrPerso/VictoriousSecret/wiki/Design#stage-1---2) 
+         * [Weapons](https://github.com/SrPerso/VictoriousSecret/wiki/Design#weapons-1)
+         * [Enemies](https://github.com/SrPerso/VictoriousSecret/wiki/Design#enemies-2) 
+         * [Score](https://github.com/SrPerso/VictoriousSecret/wiki/Design#score-1) 
+         * [Extra content](https://github.com/SrPerso/VictoriousSecret/wiki/Design#extra-content-1) 
+         * [Destructible objects](https://github.com/SrPerso/VictoriousSecret/wiki/Design#Destructible-objects-2)
+
+
+
+
+
