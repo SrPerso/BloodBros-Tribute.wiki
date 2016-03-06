@@ -1,6 +1,6 @@
 #Game analysis
 
-![Blood Bross](https://drive.google.com/open?id=0B3cZbBRTV1iZVzZnUlVSY19IZW8)
+
 
 Blood bros is a recreative game born in 1990, this game was developed and publicized by TAD Corporation in the european and japanese market, at the same time it was publicated by Fabtek corporation in USA.TAD Corporation was a manufacturer of arcade video games, it was founded by Tadashi “_TAD_” Yokoyama who would be the president of the company until it closed in 1993.This company made: Cabal (an arcade shooter like blood bros), Toki (shoot’ em up known in japan like juju densetsu), the beat’ em up Saishu Kakutou kizoku Legionnaire, Sky Smasher (shoot’ em up) and blood bros.
 
