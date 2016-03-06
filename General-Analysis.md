@@ -21,3 +21,8 @@ We could come to think that is a sequel of cabal, but not at all. blood bros is 
 The game story is really simply, it is about two brothers, in the far west trying to hunt together John, the Most wanted outlaw in dodge City. This short story doesn’t make blood bros a bad game, maybe i could say that the story doesn’t really matter, the gameplay is .
 
 Thinking about the genre we could catalog like a shooter, the game just is about aim with the scope and shooting the differents enemies simulating the far west. You must move right and left to dodge the bullets trying to survive and kill everybody in the place. Also you can destroy every building in the game eventually the mountains in the background giving you some power ups and diferents guns.
+
+
+#LVL ANALYSIS
+##Weapons
+![weapons](https://www.jardiper.es/VICTORIOUSSECRET/a_weapons.PNG)
