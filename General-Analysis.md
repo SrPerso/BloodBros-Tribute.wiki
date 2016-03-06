@@ -24,14 +24,34 @@ Thinking about the genre we could catalog like a shooter, the game just is about
 
 
 #Level Analysis
+
+## STAGE 1 - 1 
 ###Weapons
 
 ![weapons](http://www.jardiper.es/VICTORIOUSSECRET/a_weapons.png)
 
 ###Enemies
 
-![weapons](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_enemies.png)
+![enemies lvl1](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_enemies.png)
 
-###Extra Conten 
+###Extra Content 
+
 ![weapons](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_destructive.png)
 
+###Destroyable thinks 
+
+![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_houses.png)
+
+## STAGE 1 - 2
+
+###Destroyable thinks 
+
+![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_houses.png) 
+
+###Extra Content 
+
+![weapons](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_destructive.PNG)
+
+###Enemies
+
+![enemies lvl1](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_enemies.PNG)
