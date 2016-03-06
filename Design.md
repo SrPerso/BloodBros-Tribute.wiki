@@ -51,3 +51,56 @@ Once you destroyed the train train, Big Bad John appears. He starts by shooting 
 
 After defeating Big Bad John dead, the most wanted outlaw in Dodge city, the missing treasure was now the property of the Blood Brothers.
 
+***
+#Level Analysis
+
+## STAGE 1 - 1 
+
+This stage is based on a far west city, some wood houses, horses and a lot of funny villagers. 
+
+![stage1](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_stage.PNG)
+
+###Weapons
+
+![weapons](http://www.jardiper.es/VICTORIOUSSECRET/a_weapons.png)
+
+###Enemies
+
+![enemies lvl1](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_enemies.png)
+
+###Score
+
+![score](http://www.jardiper.es/VICTORIOUSSECRET/a_points.png)
+
+###Extra Content 
+
+![weapons](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_destructive.png)
+
+###Destructible objects 
+
+![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_houses.PNG)
+
+***
+
+## STAGE 1 - 2
+![stage2](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_stage.PNG)
+###Weapons
+
+![weapons](http://www.jardiper.es/VICTORIOUSSECRET/a_weapons.png)
+
+###Enemies
+
+![enemies lvl1](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_enemies.PNG)
+
+###Score
+
+![score](http://www.jardiper.es/VICTORIOUSSECRET/a_points.png)
+
+###Extra Content 
+
+![weapons](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_destructive.PNG)
+
+###Destroyable thinks 
+
+![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_houses.PNG) 
+
