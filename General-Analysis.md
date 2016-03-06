@@ -26,6 +26,7 @@ Thinking about the genre we could catalog like a shooter, the game just is about
 #Level Analysis
 
 ## STAGE 1 - 1 
+
 ###Weapons
 
 ![weapons](http://www.jardiper.es/VICTORIOUSSECRET/a_weapons.png)
@@ -34,13 +35,17 @@ Thinking about the genre we could catalog like a shooter, the game just is about
 
 ![enemies lvl1](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_enemies.png)
 
+###Score
+
+![score](http://www.jardiper.es/VICTORIOUSSECRET/a_points.PNG)
+
 ###Extra Content 
 
 ![weapons](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_destructive.png)
 
 ###Destroyable things 
 
-![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_houses.png)
+![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_houses.PNG)
 
 ## STAGE 1 - 2
 
