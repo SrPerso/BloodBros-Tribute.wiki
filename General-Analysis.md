@@ -54,6 +54,7 @@ This stage is based on a far west city, some wood houses, horses and a lot of fu
 ***
 
 ## STAGE 1 - 2
+This stage is based on the outside of the city 
 ![stage2](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_stage.PNG)
 ###Weapons
 
@@ -74,4 +75,3 @@ This stage is based on a far west city, some wood houses, horses and a lot of fu
 ###Destroyable thinks 
 
 ![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_houses.PNG) 
-
