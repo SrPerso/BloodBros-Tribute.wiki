@@ -7,7 +7,7 @@ You have three lives per credit, also you can gain an extra one by reaching 300,
 
 ![](http://www.jardiper.es/VICTORIOUSSECRET/lives.jpg)
 ##Move/Dodge
-You can play Blood Bros up to two players, a cowboy and an american indian, you can move across the x axis while not firing, and also you can roll to dodge enemy shots or explosions. When firing you stay in place and you can aim through all the screen, that makes you vulnerable but this is the key of the game, to choose between move/avoiding or firing. 
+You can play Blood Bros up to two players, a cowboy and an american indian. When not shooting, you simultaneously control your cursor and player, who can only move left and right, and also, you can roll to dodge enemy shots or explosions. While shooting, your character stays still as you move the cursor around. You can toss dynamites at any time, even while firing your primary weapon. That makes you vulnerable but this is the key of the game, to choose between move/avoiding or firing. 
 
 ![](http://www.jardiper.es/VICTORIOUSSECRET/movingdodge.jpg)
 ##Firing
