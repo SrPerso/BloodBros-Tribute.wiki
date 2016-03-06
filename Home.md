@@ -33,6 +33,7 @@ The levels are divided into 5 phases of 4 levels each, with a boss at the end of
       -Score     
       -Extra content      
       -Destroyable things    
+
    *Stage 1-2:    
       -Weapons     
       -Enemies     
