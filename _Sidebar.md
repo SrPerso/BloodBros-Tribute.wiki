@@ -46,9 +46,12 @@
          * [Game analysis](https://github.com/SrPerso/VictoriousSecret/wiki/General-Analysis#game-analysis)
          * [Plot](https://github.com/SrPerso/VictoriousSecret/wiki/General-Analysis#plot)
 
-[**UI**](https://github.com/SrPerso/VictoriousSecret/wiki/UI) 
-
-
+[**UI**](https://github.com/SrPerso/VictoriousSecret/wiki/UI)   * [Start Screen](https://github.com/SrPerso/VictoriousSecret/wiki/UI#start-screen)
+         * [Scoreboard](https://github.com/SrPerso/VictoriousSecret/wiki/UI#scoreboard)
+         * [Stage start](https://github.com/SrPerso/VictoriousSecret/wiki/UI#stage-start)
+         * [gameplay UI](https://github.com/SrPerso/VictoriousSecret/wiki/UI#gameplay-UI)
+         * [Victory screen](https://github.com/SrPerso/VictoriousSecret/wiki/UI#victory-screen)
+         * [Credits](https://github.com/SrPerso/VictoriousSecret/wiki/UI#credits)
 
 
 
