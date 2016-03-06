@@ -19,24 +19,24 @@ The levels are divided into 5 phases of 4 levels each, with a boss at the end of
 ##Index
 
 * [General Analysis](https://github.com/SrPerso/VictoriousSecret/wiki/General-Analysis)
-* [Design](https://github.com/SrPerso/VictoriousSecret/wiki/Design)
-  *Lives
-  *Move/Dodge
-  *Firing
-  *Passing Levels
-  *Destructible Objects
+* [Design](https://github.com/SrPerso/VictoriousSecret/wiki/Design)  
+  *Lives  
+  *Move/Dodge  
+  *Firing  
+  *Passing Levels     
+  *Destructible Objects   
   Enemies
-* [UI](https://github.com/SrPerso/VictoriousSecret/wiki/UI)
-  *Start Screen
-  *Scoreboard
-  *Stage Start
-  *Gameplay UI
-  *Victory Screen
-  *Credits
-* [Audio](https://github.com/SrPerso/VictoriousSecret/wiki/Audio)
-  *Start Screen
-  *Levels
-  *Player
-  *Enemies
-  *Objective
-* [Art](https://github.com/SrPerso/VictoriousSecret/wiki/Art)
+* [UI](https://github.com/SrPerso/VictoriousSecret/wiki/UI)     
+  *Start Screen   
+  *Scoreboard    
+  *Stage Start     
+  *Gameplay UI     
+  *Victory Screen     
+  *Credits     
+* [Audio](https://github.com/SrPerso/VictoriousSecret/wiki/Audio)     
+  *Start Screen      
+  *Levels      
+  *Player        
+  *Enemies       
+  *Objective         
+* [Art](https://github.com/SrPerso/VictoriousSecret/wiki/Art)       
