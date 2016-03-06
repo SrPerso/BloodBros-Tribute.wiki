@@ -44,9 +44,13 @@ Thinking about the genre we could catalog like a shooter, the game just is about
 
 ## STAGE 1 - 2
 
+###Weapons
+
+![weapons](http://www.jardiper.es/VICTORIOUSSECRET/a_weapons.png)
+
 ###Destroyable thinks 
 
-![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_houses.png) 
+![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_houses.PNG) 
 
 ###Extra Content 
 
