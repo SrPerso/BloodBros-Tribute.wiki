@@ -28,5 +28,5 @@ When you complete a level by depleting the FOE bar, the characters will start da
 ###Credits: 
 After we defeat Big Bad John, a small set of cutscenes and pictures of the protagonists will appear with text under it, showing the outcome of their adventure, and with the staff names at the end while the two characters ride into the sunset. After that, a “THE END” screen appears with red background, and the scoreboard comes up with a picture of the brothers on the background. The credits will both characters only if the game was completed by 2 players, if it was completed just by the 1p it will instead show the cowboy. 
 
-![](http://jardiper.es/VICTORIOUSSECRET/credits.PNG)
+![](http://jardiper.es/VICTORIOUSSECRET/credits2.png)
  
