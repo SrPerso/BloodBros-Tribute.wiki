@@ -4,6 +4,8 @@ Blood Bros. is really a static shoot’em up where the players move in the x axi
 #Rules
 ##Lives
 You have three lives per credit, also you can gain an extra one by reaching 300,000 points.
+
+![](http://www.jardiper.es/VICTORIOUSSECRET/lives.jpg)
 ##Move/Dodge
 You can play Blood Bros up to two players, a cowboy and an american indian, you can move across the x axis while not firing, and also you can roll to dodge enemy shots or explosions. When firing you stay in place and you can aim through all the screen, that makes you vulnerable but this is the key of the game, to choose between move/avoiding or firing. 
 
@@ -11,11 +13,15 @@ You can play Blood Bros up to two players, a cowboy and an american indian, you 
 ##Firing
 You have two buttons to fire, normal shot and dynamite. Normal shot can be improved picking power ups. There are two kinds of power ups, the “shotgun” and the “chaingun”. The first one gives you more normal shot damage and increases the aim cross, covering more area to fire. The “chaingun” is the most powerfull, it gives you more damage and covering area of fire but also, increases your rate of fire a big amount. That power ups don’t last forever, you have a limited time to use it. You can find them by shooting down some buildings or pigs that runs sometimes in front of you. Also another objects like a woman or a little indian can drop it. The second firing button is “dynamite”, it is more powerfull than normal shot and has a bigger area of effect, but you have a limited number to throw and it has a delay before hit the objective. It can be replenish. 
 It’s important to highlight that you can aim the enemy bullets to stop them before they hit you, letting you to stay in “turret” mode and take advantage of a good position.
+
+![](http://www.jardiper.es/VICTORIOUSSECRET/firing.jpg)
 ##Passing levels
 In the bottom left of the screen you can find a bar called FOE. Enemies spawns till this bar is empty. Then all remaining buildings and enemies explodes and you reacht the next level after a victory dance.
 
 ##Destructible objects
 Almost all objects/buildings in the stage can be destroyed, throwing points or improvements that can be picked by the player. Also, in some levels there’s a can that you can shot and make it jump and jump to get some extra points, and sometimes dynamite. Sometimes a large barrel rolls in front of you that can be used to cover you from being hit.
+
+![](http://www.jardiper.es/VICTORIOUSSECRET/destructible objects.jpg)
 -Bonus Objectives
 There are some bonus objectives that gives the player extra points, power ups or dynamite. In the first level we can find a woman. Across the game you can find cans, running pigs, fishes, floating logs, olds with a sack of money, or even a little indian chief.
 
