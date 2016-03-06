@@ -23,8 +23,11 @@
      * [Passing levels](https://github.com/SrPerso/VictoriousSecret/wiki/Design#passing-levels) 
      * [Destructible objects](https://github.com/SrPerso/VictoriousSecret/wiki/Design#destructive-objects) 
      * [Enemies](https://github.com/SrPerso/VictoriousSecret/wiki/Design#enemies) 
+
  * [Level analysis](https://github.com/SrPerso/VictoriousSecret/wiki/Design#level-analysis) 
+
      * [Stage 1-1](https://github.com/SrPerso/VictoriousSecret/wiki/Design#stage-1---1) 
+
          * [Weapons](https://github.com/SrPerso/VictoriousSecret/wiki/Design#weapons)
          * [Enemies](https://github.com/SrPerso/VictoriousSecret/wiki/Design#enemies-1) 
          * [Score](https://github.com/SrPerso/VictoriousSecret/wiki/Design#score) 
@@ -38,7 +41,19 @@
          * [Extra content](https://github.com/SrPerso/VictoriousSecret/wiki/Design#extra-content-1) 
          * [Destructible objects](https://github.com/SrPerso/VictoriousSecret/wiki/Design#Destructible-objects-2)
 
+[**General Analysis**](https://github.com/SrPerso/VictoriousSecret/wiki/General-Analysis) 
 
+         * [Game analysis](https://github.com/SrPerso/VictoriousSecret/wiki/General-Analysis#game-analysis)
+         * [Plot](https://github.com/SrPerso/VictoriousSecret/wiki/General-Analysis#plot)
+
+[**UI**](https://github.com/SrPerso/VictoriousSecret/wiki/UI) 
+
+         * [Start Screen](https://github.com/SrPerso/VictoriousSecret/wiki/UI#start-screen)
+         * [Scoreboard](https://github.com/SrPerso/VictoriousSecret/wiki/UI#scoreboard)
+         * [Stage start](https://github.com/SrPerso/VictoriousSecret/wiki/UI#stage-start)
+         * [gameplay UI](https://github.com/SrPerso/VictoriousSecret/wiki/UI#gameplay-UI)
+         * [Victory screen](https://github.com/SrPerso/VictoriousSecret/wiki/UI#victory-screen)
+         * [Credits](https://github.com/SrPerso/VictoriousSecret/wiki/UI#credits)
 
 
 
