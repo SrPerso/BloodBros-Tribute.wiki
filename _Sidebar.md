@@ -1,4 +1,4 @@
-iNDEX
+
 [Home](https://github.com/SrPerso/VictoriousSecret/wiki)  
  [Victorious Secret](https://github.com/SrPerso/VictoriousSecret/wiki#victorious-secret)   
 [Art](https://github.com/SrPerso/VictoriousSecret/wiki/Art)   
