@@ -38,7 +38,7 @@ Thinking about the genre we could catalog like a shooter, the game just is about
 
 ![weapons](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_destructive.png)
 
-###Destroyable thinks 
+###Destroyable things 
 
 ![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_houses.png)
 
