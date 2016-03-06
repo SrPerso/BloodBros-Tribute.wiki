@@ -5,7 +5,7 @@ The start screen will remain silent until the Blood Bros. logo shows up, and the
 
 ###Levels
 At the beginning of each stage a [short audio plays](http://jardiper.es/VICTORIOUSSECRET/Audio/stagescreen.wav), and it’s the same for all of them.
-Each level the same [theme](http://jardiper.es/VICTORIOUSSECRET/Audio/level.wav) that loops itself, as the player may take longer than what the audio plays for to complete the level. The music is very upbeat and has a western vibe on most of the levels that goes with the general mood of the game. There’s also a [victory theme](http://jardiper.es/VICTORIOUSSECRET/Audio/victoria.wav) when you complete the level, but it’s the same for all of them except for the bosses level, where the victory theme changes. 
+Each level the same [theme](http://jardiper.es/VICTORIOUSSECRET/level.wav) that loops itself, as the player may take longer than what the audio plays for to complete the level. The music is very upbeat and has a western vibe on most of the levels that goes with the general mood of the game. There’s also a [victory theme](http://jardiper.es/VICTORIOUSSECRET/Audio/victoria.wav) when you complete the level, but it’s the same for all of them except for the bosses level, where the victory theme changes. 
 
 ###Player 
 Shooting the gun always makes a [fx sound](http://jardiper.es/VICTORIOUSSECRET/Audio/disparo.wav), and each gun or power-ups has a different sound, [i.e](http://jardiper.es/VICTORIOUSSECRET/Audio/disparoarma2.wav). Picking up power-ups or points also makes a [certain sound](http://jardiper.es/VICTORIOUSSECRET/Audio/powerup.wav), which is the same sound that they make when they spawn. When hit the character [groans](http://jardiper.es/VICTORIOUSSECRET/Audio/playerhit.wav).
