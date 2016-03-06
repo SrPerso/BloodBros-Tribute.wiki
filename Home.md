@@ -19,6 +19,14 @@ The levels are divided into 5 phases of 4 levels each, with a boss at the end of
 ##Index
 
 * [General Analysis](https://github.com/SrPerso/VictoriousSecret/wiki/General-Analysis)     
+ 
+* [Design](https://github.com/SrPerso/VictoriousSecret/wiki/Design)  
+  *Lives  
+  *Move/Dodge  
+  *Firing  
+  *Passing Levels     
+  *Destructible Objects   
+
   *Stage 1-1:    
       -Weapons     
       -Enemies     
@@ -30,14 +38,8 @@ The levels are divided into 5 phases of 4 levels each, with a boss at the end of
       -Enemies     
       -Score     
       -Extra content      
-      -Destroyable things   
-* [Design](https://github.com/SrPerso/VictoriousSecret/wiki/Design)  
-  *Lives  
-  *Move/Dodge  
-  *Firing  
-  *Passing Levels     
-  *Destructible Objects   
-  Enemies
+      -Destroyable things  
+  
 * [UI](https://github.com/SrPerso/VictoriousSecret/wiki/UI)     
   *Start Screen   
   *Scoreboard    
