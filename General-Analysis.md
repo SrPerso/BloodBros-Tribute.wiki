@@ -27,7 +27,7 @@ Thinking about the genre we could catalog like a shooter, the game just is about
 
 ## STAGE 1 - 1 
 
-
+This stage is based on a far west city, some wood houses, horses and a lot of funny villagers. 
 
 ![stage1](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_stage.PNG)
 
