@@ -22,11 +22,11 @@ Depending of the stage you are, there‘s a theme, it can be about cowboys  and/
 We have four kind of enemies, men, chariots, planes and final bosses. 
 Men enemies try to kill you in two ways, by shooting bullets or throwing bombs to you, some Indians shots fire arrows. They also can roll like you to avoid your shots. You can find some of them riding horses. They die with a single shot .
 Chariots are harder to kill than men, but they shot slowly. You can find some kinds of chariots, the typical west chariot, canoes,  wagons, or even a zeppelin. In this section is included some muscle men, indian warrior, sinister men or men in barrels, harder than normal men enemies that works like chariots. That kind of enemy can deploy turrets that fires to you with a dangerous burst. They can drop some extra points or power ups.
-*Final bosses. The game has five final bosses, the first one is a train, that comes from far to you over the rails. It has a lot of turrets and launches several bombs. Also a handful of men appears from it. 
-*The second one is a large zeppelin with twelve cannons that fires larges bursts of bombs while extra-equiped chariots runs under it. 
-*The third one are three giant birds, one blue and two pink, that throws a high amount of fireballs harder to dodge. When the pink ones are dead, the main bird launches a lot of eggs deploying running chickens that spits bombs to you.
-*The forth one is a giant rattlesnake, that launches fireballs and rare bombs that leaves flames in the ground.
-*The final one is Big Bad John, but before him there is an armored train with a lot of cannons and men to stop you.
+*-Final bosses. The game has five final bosses, the first one is a train, that comes from far to you over the rails. It has a lot of turrets and launches several bombs. Also a handful of men appears from it. 
+*-The second one is a large zeppelin with twelve cannons that fires larges bursts of bombs while extra-equiped chariots runs under it. 
+*-The third one are three giant birds, one blue and two pink, that throws a high amount of fireballs harder to dodge. When the pink ones are dead, the main bird launches a lot of eggs deploying running chickens that spits bombs to you.
+*-The forth one is a giant rattlesnake, that launches fireballs and rare bombs that leaves flames in the ground.
+*-The final one is Big Bad John, but before him there is an armored train with a lot of cannons and men to stop you.
 Once you destroyed the train train, Big Bad John appears. He starts by shooting you with his gun and throwing bouncing barrels that explodes in your position. When you take his half-life, John removes his poncho and instead of barrels, he throws bursts of dynamites. 
 After defeating Big Bad John dead, the most wanted outlaw in Dodge city, the missing treasure was now the property of the Blood Brothers.
 
