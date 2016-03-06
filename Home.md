@@ -25,22 +25,21 @@ The levels are divided into 5 phases of 4 levels each, with a boss at the end of
   *Move/Dodge  
   *Firing  
   *Passing Levels     
-  *Destructible Objects   
+  -Destructible Objects 
 
   *Stage 1-1:    
       -Weapons     
       -Enemies     
       -Score     
       -Extra content      
-      -Destroyable things    
+      -Destructible Objects   
 
    *Stage 1-2:    
       -Weapons     
       -Enemies     
       -Score     
       -Extra content      
-      -Destroyable things  
-  
+      -Destructible Objects
 * [UI](https://github.com/SrPerso/VictoriousSecret/wiki/UI)     
   *Start Screen   
   *Scoreboard    
