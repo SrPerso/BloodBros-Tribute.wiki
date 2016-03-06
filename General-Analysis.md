@@ -22,7 +22,7 @@ The game story is really simply, it is about two brothers, in the far west tryin
 
 Thinking about the genre we could catalog like a shooter, the game just is about aim with the scope and shooting the differents enemies simulating the far west. You must move right and left to dodge the bullets trying to survive and kill everybody in the place. Also you can destroy every building in the game eventually the mountains in the background giving you some power ups and diferents guns.
 
-
+***
 #Level Analysis
 
 ## STAGE 1 - 1 
