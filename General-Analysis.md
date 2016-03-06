@@ -25,4 +25,4 @@ Thinking about the genre we could catalog like a shooter, the game just is about
 
 #LVL ANALYSIS
 ##Weapons
-![weapons](https://www.jardiper.es/VICTORIOUSSECRET/a_weapons.PNG)
+![weapons](https://www.jardiper.es/VICTORIOUSSECRET/a_weapons.png)
