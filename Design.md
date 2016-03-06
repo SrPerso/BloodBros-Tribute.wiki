@@ -28,5 +28,6 @@ Chariots are harder to kill than men, but they shot slowly. You can find some ki
 * The forth one is a giant rattlesnake, that launches fireballs and rare bombs that leaves flames in the ground.
 * The final one is Big Bad John, but before him there is an armored train with a lot of cannons and men to stop you.
 Once you destroyed the train train, Big Bad John appears. He starts by shooting you with his gun and throwing bouncing barrels that explodes in your position. When you take his half-life, John removes his poncho and instead of barrels, he throws bursts of dynamites. 
+
 After defeating Big Bad John dead, the most wanted outlaw in Dodge city, the missing treasure was now the property of the Blood Brothers.
 
