@@ -100,7 +100,7 @@ This stage is based on a far west city, some wood houses, horses and a lot of fu
 
 ![weapons](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_destructive.PNG)
 
-###Destroyable thinks 
+###Destructive objects
 
 ![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_houses.PNG) 
 
