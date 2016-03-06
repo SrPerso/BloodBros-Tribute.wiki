@@ -37,7 +37,7 @@ Thinking about the genre we could catalog like a shooter, the game just is about
 
 ###Score
 
-![score](http://www.jardiper.es/VICTORIOUSSECRET/a_points.PNG)
+![score](http://www.jardiper.es/VICTORIOUSSECRET/a_points.png)
 
 ###Extra Content 
 
@@ -53,14 +53,21 @@ Thinking about the genre we could catalog like a shooter, the game just is about
 
 ![weapons](http://www.jardiper.es/VICTORIOUSSECRET/a_weapons.png)
 
-###Destroyable thinks 
+###Enemies
 
-![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_houses.PNG) 
+![enemies lvl1](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_enemies.PNG)
+
+###Score
+
+![score](http://www.jardiper.es/VICTORIOUSSECRET/a_points.png)
 
 ###Extra Content 
 
 ![weapons](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_destructive.PNG)
 
-###Enemies
+###Destroyable thinks 
 
-![enemies lvl1](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_enemies.PNG)
+![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_houses.PNG) 
+
+
+
