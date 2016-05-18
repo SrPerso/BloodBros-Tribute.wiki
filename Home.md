@@ -15,7 +15,7 @@ The levels are divided into 5 phases of 4 levels each, with a boss at the end of
 * Carlos Peralta (SrPerso) : Management
 * Marc Samper (marcsamper) : QA
 
-#INDEX
+#Index
 
 [**Home**](https://github.com/SrPerso/VictoriousSecret/wiki)  
 
