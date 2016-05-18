@@ -15,7 +15,19 @@ The levels are divided into 5 phases of 4 levels each, with a boss at the end of
 * Carlos Peralta (SrPerso) : Management
 * Marc Samper (marcsamper) : QA
 
-#Index
+##Info
+
+Do You want to follow us in our development? Follo us in:
+
+[**Public Trello**](https://trello.com/b/gWuYRdyK/victorioussecret)  
+[**Github Victorious repository**](https://github.com/SrPerso/VictoriousSecret/)  
+[**Github BloodBros repository**](https://github.com/SrPerso/VictoriousSecret/tree/master/bloodbros) 
+[**Github BloodBros Releases**](https://github.com/SrPerso/VictoriousSecret/releases)  
+
+Do You want to help us in our development? Now you can help us making issues for the Victorious Secret's QA departament: 
+[**Github BloodBros Releases**](https://github.com/SrPerso/VictoriousSecret/issues) 
+
+##Index
 
 [**Home**](https://github.com/SrPerso/VictoriousSecret/wiki)  
 
