@@ -26,7 +26,7 @@ Do You want to follow us in our development? Follo us in:
 
 Do You want to help us in our development? Now you can help us making issues for the Victorious Secret's QA departament: 
 
-* [**Github BloodBros Releases**](https://github.com/SrPerso/VictoriousSecret/issues) 
+* [**Github BloodBros Issues**](https://github.com/SrPerso/VictoriousSecret/issues) 
 
 ##Index
 
@@ -83,6 +83,5 @@ Do You want to help us in our development? Now you can help us making issues for
  * [gameplay UI](https://github.com/SrPerso/VictoriousSecret/wiki/UI#gameplay-UI)
  * [Victory screen](https://github.com/SrPerso/VictoriousSecret/wiki/UI#victory-screen)
  * [Credits](https://github.com/SrPerso/VictoriousSecret/wiki/UI#credits)
-
 
 
