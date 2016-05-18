@@ -25,6 +25,7 @@ Do You want to follow us in our development? Follo us in:
 [**Github BloodBros Releases**](https://github.com/SrPerso/VictoriousSecret/releases)  
 
 Do You want to help us in our development? Now you can help us making issues for the Victorious Secret's QA departament: 
+
 [**Github BloodBros Releases**](https://github.com/SrPerso/VictoriousSecret/issues) 
 
 ##Index
