@@ -7,7 +7,7 @@
 
 [**Audio**](https://github.com/SrPerso/VictoriousSecret/wiki/Audio) 
 
- ** [Start Screen](https://github.com/SrPerso/VictoriousSecret/wiki/Audio#start-screen) 
+ * [Start Screen](https://github.com/SrPerso/VictoriousSecret/wiki/Audio#start-screen) 
  * [Levels](https://github.com/SrPerso/VictoriousSecret/wiki/Audio#levels) 
  * [player](https://github.com/SrPerso/VictoriousSecret/wiki/Audio#player) 
  * [enemies](https://github.com/SrPerso/VictoriousSecret/wiki/Audio#enemies) 
