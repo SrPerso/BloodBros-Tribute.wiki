@@ -1,4 +1,4 @@
-#Blood Bros.
+# Blood Bros.
 
 Blood Bros. is a 1990 arcade shooting game where the player or players take control of a cowboy (player 1) or and Indian (player 2) and have to shoot their way through 20 different levels filled with different kinds of enemies, ranging from outlaws to trains to even giant birds who spit fire, with the final purpose of defeating Big Bad John. 
 
