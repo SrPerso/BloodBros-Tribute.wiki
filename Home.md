@@ -8,14 +8,14 @@ The levels are divided into 5 phases of 4 levels each, with a boss at the end of
 ![](http://img.gamefaqs.net/screens/8/7/4/gfs_3578_2_52.jpg)
 
 
-##Victorious Secret
+## Victorious Secret
 
 * Adrián Castillo (adriancl1) : Code
 * Esteban Marín (estebanmi) : Art/Design
 * Carlos Peralta (SrPerso) : Management
 * Marc Samper (marcsamper) : QA
 
-##Info
+## Info
 
 Do You want to follow us in our development? Follo us in:
 
@@ -28,7 +28,7 @@ Do You want to help us in our development? Now you can help us making issues for
 
 * [**Github BloodBros Issues**](https://github.com/SrPerso/VictoriousSecret/issues) 
 
-##Index
+## Index
 
 [**Home**](https://github.com/SrPerso/VictoriousSecret/wiki)  
 
