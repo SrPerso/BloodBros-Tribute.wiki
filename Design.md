@@ -1,31 +1,31 @@
-#Intro
+# Intro
 Blood Bros. is really a static shoot’em up where the players move in the x axis, running and somersaulting to avoid enemy shots while firing them down. You must play across five stages divided in four levels defeating a final boss in the last of each one.
 
-#Rules
-##Lives
+# Rules
+## Lives
 You have three lives per credit, also you can gain an extra one by reaching 300,000 points.
 
 ![](http://www.jardiper.es/VICTORIOUSSECRET/lives.jpg)
-##Move/Dodge
+## Move/Dodge
 You can play Blood Bros up to two players, a cowboy and an american indian. When not shooting, you simultaneously control your cursor and player, who can only move left and right, and also, you can roll to dodge enemy shots or explosions. While shooting, your character stays still as you move the cursor around. You can toss dynamites at any time, even while firing your primary weapon. That makes you vulnerable but this is the key of the game, to choose between move/avoiding or firing. 
 
 ![](http://www.jardiper.es/VICTORIOUSSECRET/movingdodge.jpg)
-##Firing
+## Firing
 You have two buttons to fire, normal shot and dynamite. Normal shot can be improved picking power ups. There are two kinds of power ups, the “shotgun” and the “chaingun”. The first one gives you more normal shot damage and increases the aim cross, covering more area to fire. The “chaingun” is the most powerfull, it gives you more damage and covering area of fire but also, increases your rate of fire a big amount. That power ups don’t last forever, you have a limited time to use it. You can find them by shooting down some buildings or pigs that runs sometimes in front of you. Also another objects like a woman or a little indian can drop it. The second firing button is “dynamite”, it is more powerfull than normal shot and has a bigger area of effect, but you have a limited number to throw and it has a delay before hit the objective. It can be replenish. 
 It’s important to highlight that you can aim the enemy bullets to stop them before they hit you, letting you to stay in “turret” mode and take advantage of a good position.
 
 ![](http://www.jardiper.es/VICTORIOUSSECRET/firing.jpg)
-##Passing levels
+## Passing levels
 In the bottom left of the screen you can find a bar called FOE. Enemies spawns till this bar is empty. Then all remaining buildings and enemies explodes and you reacht the next level after a victory dance.
 
-##Destructible objects
+## Destructible objects
 Almost all objects/buildings in the stage can be destroyed, throwing points or improvements that can be picked by the player. Also, in some levels there’s a can that you can shot and make it jump and jump to get some extra points, and sometimes dynamite. Sometimes a large barrel rolls in front of you that can be used to cover you from being hit.
 
 ![](http://www.jardiper.es/VICTORIOUSSECRET/destructible objects.jpg)
 -Bonus Objectives
 There are some bonus objectives that gives the player extra points, power ups or dynamite. In the first level we can find a woman. Across the game you can find cans, running pigs, fishes, floating logs, olds with a sack of money, or even a little indian chief.
 
-##Enemies
+## Enemies
 Depending of the stage you are, there‘s a theme, it can be about cowboys  and/or Indians to kill. The enemies appears from the sides, outside the screen, but also they can appear through windows, holes, doors and any kind of logic place. 
 We have four kind of enemies, men, chariots, planes and final bosses. 
 Men enemies try to kill you in two ways, by shooting bullets or throwing bombs to you, some Indians shots fire arrows. They also can roll like you to avoid your shots. You can find some of them riding horses. They die with a single shot .
@@ -52,7 +52,7 @@ Once you destroyed the train train, Big Bad John appears. He starts by shooting 
 After defeating Big Bad John dead, the most wanted outlaw in Dodge city, the missing treasure was now the property of the Blood Brothers.
 
 ***
-#Level Analysis
+# Level Analysis
 
 ## STAGE 1 - 1 
 
@@ -60,23 +60,23 @@ This stage is based on a far west city, some wood houses, horses and a lot of fu
 
 ![stage1](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_stage.PNG)
 
-###Weapons
+### Weapons
 
 ![weapons](http://www.jardiper.es/VICTORIOUSSECRET/a_weapons.png)
 
-###Enemies
+### Enemies
 
 ![enemies lvl1](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_enemies.png)
 
-###Score
+### Score
 
 ![score](http://www.jardiper.es/VICTORIOUSSECRET/a_points.png)
 
-###Extra Content 
+### Extra Content 
 
 ![weapons](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_destructive.png)
 
-###Destructible objects 
+### Destructible objects 
 
 ![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl1_houses.PNG)
 
@@ -84,22 +84,22 @@ This stage is based on a far west city, some wood houses, horses and a lot of fu
 
 ## STAGE 1 - 2
 ![stage2](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_stage.PNG)
-###Weapons
+### Weapons
 
 ![weapons](http://www.jardiper.es/VICTORIOUSSECRET/a_weapons.png)
 
-###Enemies
+### Enemies
 
 ![enemies lvl1](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_enemies.PNG)
 
-###Score
+### Score
 
 ![score](http://www.jardiper.es/VICTORIOUSSECRET/a_points.png)
 
-###Extra Content 
+### Extra Content 
 
 ![weapons](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_destructive.PNG)
 
-###Destructible objects
+### Destructible objects
 
 ![houses](http://www.jardiper.es/VICTORIOUSSECRET/lvl2_houses.PNG) 
